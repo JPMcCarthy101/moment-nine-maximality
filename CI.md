@@ -44,8 +44,10 @@ identifiers:
 | `actions/setup-python` | `v7.1.0` | `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0` |
 | `actions/upload-artifact` | `v7.0.2` | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` |
 
-The YAML has been parsed locally and its triggers, permissions, action inputs
-and shell syntax checked. The workflow has not yet been executed on GitHub.
-Local validation is not a successful GitHub run or an independent verification
-of the mathematical theorem. A future successful run establishes completion of
-the specified implemented checks on the files identified by that run's receipt.
+The [first hosted execution](https://github.com/JPMcCarthy101/moment-nine-maximality/actions/runs/48297006270) completed successfully
+on 9 December 2026, on commit `02e0259bf9d75f89978b91c45a9e795455d4e90c`.
+The integrity checks, editorial checks, all twelve computational stages and
+artifact upload succeeded. See [the recorded status](records/github-actions/first_success.json).
+Subsequent commits have separate workflow runs. A successful run establishes
+completion of the specified implemented checks, not independent verification
+of the full mathematical theorem.

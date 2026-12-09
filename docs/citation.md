@@ -2,9 +2,9 @@
 
 ## Computational supplement
 
-The repository preparation is labelled `1.0.0-rc.1`, a local release candidate rather than a published release. The current local citation is:
+The repository is https://github.com/JPMcCarthy101/moment-nine-maximality. The prepared first release version is `1.0.0`. The citation below should include the actual fixed tag, corresponding full commit, release URL and release date once issued:
 
-> Moment-nine maximality project. *Computational supplement to A uniform extension of the moment-level maximality results of Banica and Palcoux*. Repository preparation `1.0.0-rc.1`; computational version `moment-nine-2026.12.08-r4`; accompanying manuscript/documentation version `moment-nine-2026.12.09-r5`. Wholly AI-produced under the prompting and direction of J.P. McCarthy. Core source/data SHA-256 identity: `4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734`.
+> Moment-nine maximality project. *Computational supplement to A uniform extension of the moment-level maximality results of Banica and Palcoux*. Repository version `1.0.0`; computational version `moment-nine-2026.12.08-r4`; accompanying manuscript/documentation version `moment-nine-2026.12.09-r5`. Wholly AI-produced under the prompting and direction of J.P. McCarthy. Core source/data SHA-256 identity: `4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734`.
 
 [CITATION.cff](../CITATION.cff) gives machine-readable metadata for the software project. Its project-entity author entry avoids assigning personal authorship of the AI-generated programs and new proof to the human contributor. J.P. McCarthy is identified as contact. The metadata does not list an AI system as a human contributor or imply endorsement by any cited researcher.
 
@@ -12,16 +12,16 @@ The versioned manuscript is titled **A uniform extension of the moment-level max
 
 ## Release metadata to complete
 
-`v1.0.0` is the proposed first repository tag; it has not been created or published by this preparation. Before public deposition, the final repository owner/name, immutable release or tag URL, release date and corresponding commit should be inserted into the citation metadata. An archival DOI may be added if one is actually issued. No URL, DOI, release date or commit identifier is fabricated here.
+The actual repository is https://github.com/JPMcCarthy101/moment-nine-maximality. The first fixed tag is intended to be `v1.0.0`. Consult the [GitHub releases page](https://github.com/JPMcCarthy101/moment-nine-maximality/releases) for publication status; cite the actual fixed release URL, release date and full commit once issued. Do not cite only a mutable branch. An archival DOI may be added if one is actually issued.
 
 The preserved computational `VERSION` remains r4 even when repository organisation receives its first tag. The editorial `MANUSCRIPT_VERSION` remains r5. A repository release should cite all relevant identities rather than renaming the original program/data version.
 
-Licensing decisions and any third-party exclusions must be resolved as described in [LICENSE_STATUS.md](../LICENSE_STATUS.md). Citation metadata alone does not grant a license. The contributor controls the final manuscript designation and release to Hexagon or a personal webpage.
+The approved licence scopes and third-party exclusions are described in [LICENSE.md](../LICENSE.md) and [LICENSE_STATUS.md](../LICENSE_STATUS.md). MIT in the software citation metadata refers to project-origin code, not to the separate numerical-data and documentation terms. The contributor controls the final manuscript designation and release to Hexagon or a personal webpage.
 
 ## Principal mathematical inputs and predecessors
 
 1. **J.P. McCarthy**, *Maximality Levels of the classical permutation group in the quantum permutation group*, [arXiv:2603.21759v2](https://arxiv.org/abs/2603.21759v2), especially Theorem 7.10. This is the established moment-six input and the source of the Tannaka–Krein conventions used by the manuscript.
-2. **Claude and Teo**, *On the maximality conjecture for quantum permutation groups*, [Hexagon 2611.00001v1](https://hexagonmath.org/2611.00001v1), contributed by Teo Banica. The contraction and character methods are the principal methodological predecessor. Theorem 9.5 establishes degree seven uniformly; Theorem 9.9 gives the degree-eight half-turn result for $7\leq N\leq37$; Corollary 9.13 reports computational degree-eight agreement for $8\leq N\leq37$; Theorem 9.24 reports numerical degree-nine results at $N\in\{9,10,11,12,13,17,19,23\}$. The bibliography retains the actual byline.
-3. **Sébastien Palcoux**, *Permutation algebras in fusion categories and weak group-theoreticity*, [Hexagon 2612.00061v2](https://hexagonmath.org/2612.00061v2), Proposition 11.7. Its seven-point degree-eight conclusion is under the specified complex fusion-category hypotheses, with a fibre-compatible tensor functor to $\operatorname{Rep}(S_n)$ that carries the generating permutation algebra to the ordinary one and is not an equivalence. The overlap is credited in that setting; it is not asserted as a theorem for all infinite compact intermediates.
+2. **Claude and Teo**, *On the maximality conjecture for quantum permutation groups*, [Hexagon 2611.00001v1](https://hexagonmath.org/2611.00001v1), contributed by Teo Banica. The contraction and character methods are the principal methodological predecessor. Theorem 9.5 establishes degree seven uniformly; Theorem 9.9 gives the degree-eight half-turn result for 7 ≤ N ≤ 37; Corollary 9.13 reports computational degree-eight agreement for 8 ≤ N ≤ 37; Theorem 9.24 reports numerical degree-nine results at N ∈ {9, 10, 11, 12, 13, 17, 19, 23}. The bibliography retains the actual byline.
+3. **Sébastien Palcoux**, *Permutation algebras in fusion categories and weak group-theoreticity*, [Hexagon 2612.00061v2](https://hexagonmath.org/2612.00061v2), Proposition 11.7. Its seven-point degree-eight conclusion is under the specified complex fusion-category hypotheses, with a fibre-compatible tensor functor to `Rep(S_n)` that carries the generating permutation algebra to the ordinary one and is not an equivalence. The overlap is credited in that setting; it is not asserted as a theorem for all infinite compact intermediates.
 
 The manuscript gives the remaining partition-calculus, reconstruction, Haar-averaging and combinatorial references where used. None of these citations implies review or endorsement of the present AI-generated investigation.

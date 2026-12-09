@@ -90,7 +90,7 @@ The `files` mapping, rather than the enclosing manifest object, is hashed. Paths
 
 The repository's `.gitattributes` preserves exact file bytes rather than performing checkout line-ending conversion, including on Windows. After an intentional change to repository documentation or tooling, regenerate its payload manifest using `python tools/verify_integrity.py --write`; the helper still rejects any change to the preserved computational file set or identity.
 
-The core identity does not cover the README, editorial documentation, repository helpers, CI configuration or manuscript source. The repository preparation is labelled `1.0.0-rc.1`, a local release candidate. Its commit and release/package manifests identify these surrounding files. Those records must remain distinct from the core mathematical input identity. `MANUSCRIPT_VERSION` identifies the editorial version; changing it does not rename the computation.
+The core identity does not cover the README, editorial documentation, repository helpers, CI configuration or manuscript source. The initial repository preparation was labelled `1.0.0-rc.1`; `REPOSITORY_VERSION` identifies the prepared release version 1.0.0. Its commit and release/package manifests identify these surrounding files. Those records must remain distinct from the core mathematical input identity. `MANUSCRIPT_VERSION` identifies the editorial version; changing it does not rename the computation.
 
 ## Three distinct evidence sets
 
@@ -106,7 +106,7 @@ The original r4 stage times total **307.382 seconds**; the largest measured chil
 
 ## Hosted workflow
 
-The workflow at `.github/workflows/verify.yml` is supplied for subsequent hosted execution. At repository preparation it has **not yet run on GitHub Actions**. A local reproduction, workflow syntax check or successful packaging check must not be described as a hosted CI run. Actual GitHub results can be reported once available, with their commit and run identifiers.
+The workflow at `.github/workflows/verify.yml` has completed its [first successful hosted execution](https://github.com/JPMcCarthy101/moment-nine-maximality/actions/runs/48297006270) on 9 December 2026, on commit `02e0259bf9d75f89978b91c45a9e795455d4e90c`. The [hosted-run record](../records/github-actions/first_success.json) is separate from the local reproduction and historical evidence. Subsequent commits have their own run records.
 
 ## Interpreting changes
 

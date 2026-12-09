@@ -15,4 +15,4 @@ The scientific references are cited for their mathematics. Their papers, books, 
 
 The separate manuscript source uses `partmac.tex` and `partmac.sty`. The supplied macro source credits Daniel Gromada, 2019–2020, but contains no explicit redistribution licence. These files and the manuscript source are excluded from this computational repository pending confirmation of the applicable permission. The [author's upstream macro repository](https://github.com/gromadan/partmac) is identified for that purpose. This exclusion has no effect on computational reproduction.
 
-Project code, data and documentation licensing is proposed separately in [LICENSE_STATUS.md](LICENSE_STATUS.md). No licence grant or copyright ownership for third-party material is asserted by that proposal.
+The approved scoped terms for project code, data and documentation are in [LICENSE.md](LICENSE.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md). No licence grant or copyright ownership for third-party material is asserted.
