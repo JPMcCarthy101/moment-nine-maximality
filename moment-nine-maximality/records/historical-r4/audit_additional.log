@@ -1,0 +1,7 @@
+Counting inequalities: all 3425 proper equality patterns at k=9
+Ninth roots: rational interval propagation and all five basis dimensions passed
+Two-endpoint literal check at N=6: 813075239588985157609, 2613383034743334704500
+Nine-output contraction: three independent literal-colour checks passed
+Two-endpoint literal check at N=7: -4709692427338335926500, 10395254198628947942227
+Two-endpoint literal check at N=8: 33358501221348023233748, -26460319454186775539280
+PASS. Additional exact convention and boundary checks completed.

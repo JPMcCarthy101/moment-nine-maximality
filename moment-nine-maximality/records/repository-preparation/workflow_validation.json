@@ -1,0 +1,56 @@
+{
+  "checked_date": "2026-12-09",
+  "workflow_sha256": "fc1a19834ac9cab7f017892b4298ff76eeaec49ab1b451ad32654965bd7fb482",
+  "yaml_parser": "PyYAML 6.0.3",
+  "yaml_parse": "passed",
+  "structural_checks": "passed",
+  "step_checks": [
+    {
+      "step": "Initialise workflow record",
+      "kind": "bash_syntax",
+      "passed": true
+    },
+    {
+      "step": "Check out repository",
+      "kind": "official_action_inputs",
+      "passed": true
+    },
+    {
+      "step": "Set up Python",
+      "kind": "official_action_inputs",
+      "passed": true
+    },
+    {
+      "step": "Install pinned dependencies",
+      "kind": "bash_syntax",
+      "passed": true
+    },
+    {
+      "step": "Check environment and workflow syntax",
+      "kind": "bash_syntax",
+      "passed": true
+    },
+    {
+      "step": "Verify preserved files and historical records",
+      "kind": "bash_syntax",
+      "passed": true
+    },
+    {
+      "step": "Verify notation interfaces and worked-example scales",
+      "kind": "bash_syntax",
+      "passed": true
+    },
+    {
+      "step": "Run all twelve computational stages",
+      "kind": "bash_syntax",
+      "passed": true
+    },
+    {
+      "step": "Retain verification logs and execution receipt",
+      "kind": "official_action_inputs",
+      "passed": true
+    }
+  ],
+  "github_execution": "not_run",
+  "scope": "YAML, selected workflow structure, pinned-action metadata inputs and bash syntax; not GitHub execution or full GitHub schema validation."
+}

@@ -1,0 +1,26 @@
+Certificate keys and every finite parameter interval: complete.
+7 points: 14 free coordinates
+8 points: 66 free coordinates
+Noncrossing dimensions verified in the exceptional cases.
+Building k=7, j=0
+  full minor: field component 0, bound 25, tail x >= 4
+Building k=7, j=1
+  full minor: field component 0, bound 25, tail x >= 0
+Building k=8, j=1
+  full minor: field component 1, bound 144, tail x >= 1
+  N=7, odd characters: augmented matrix has full column rank 15 mod 1009
+  N=6, odd characters: augmented matrix has full column rank 16 mod 1009
+Building k=8, j=2
+  j=2: 10 positive leading minors on N >= 55; all 47 smaller stable integers checked
+  N=7, j=2: positive on the physical 10-dimensional block
+  N=6, j=2: positive on the physical 8-dimensional block
+Building k=8, j=4
+  j=4: 12 positive leading minors on N >= 68; all 60 smaller stable integers checked
+  N=7, j=4: positive on the physical 12-dimensional block
+  N=6, j=4: positive on the physical 10-dimensional block
+Building k=8, j=0
+  seven-output map alone: exact positive definite trace obstruction at N=8
+  j=0: 14 positive leading minors on N >= 71; all 63 smaller stable integers checked
+  N=7, j=0: positive on the physical 13-dimensional block
+  N=6, j=0: positive on the physical 11-dimensional block
+PASS. All stated exact checks completed.

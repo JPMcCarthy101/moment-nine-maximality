@@ -1,0 +1,287 @@
+{
+  "version": "moment-nine-2026.12.08-r4",
+  "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+  "started_utc": "2026-12-08T11:39:14.724728+00:00",
+  "finished_utc": "2026-12-08T11:44:22.127181+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "assertions_enabled": true,
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "success": true,
+  "record_kind": "Derived historical summary, not the original execution receipt.",
+  "original_receipt_sha256": "028247a15db670c74f9b83b461bf2b58ef492f187af23736d5735072bc2df462",
+  "origin_note": "The unchanged original receipt is retained privately because it includes private workspace paths. Original stage logs and the source/data manifest are reproduced here without edits. Commands below are portable equivalents; they are not transcriptions of the original absolute paths.",
+  "stages": [
+    {
+      "name": "coverage",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:14.727327+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "coverage.log",
+      "resource_usage": {
+        "user_cpu_seconds": 0.021249,
+        "system_cpu_seconds": 0.021249,
+        "max_rss": 22716,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 0.045085,
+      "finished_utc": "2026-12-08T11:39:14.772595+00:00",
+      "log_sha256": "ac6958e4d2320af2c32b244f8c2200a8b1c85b1ff38d227d328e9aa0af7906fc",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/coverage.py"
+      ]
+    },
+    {
+      "name": "verify",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:14.772912+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "verify.log",
+      "resource_usage": {
+        "user_cpu_seconds": 18.247377,
+        "system_cpu_seconds": 0.338957,
+        "max_rss": 255704,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 18.597963,
+      "finished_utc": "2026-12-08T11:39:33.371512+00:00",
+      "log_sha256": "68febff2da480709f8eab4ff7253990bd23ab63548e631791ef06907899d3975",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/verify.py"
+      ]
+    },
+    {
+      "name": "direct_check",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:33.371974+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "direct_check.log",
+      "resource_usage": {
+        "user_cpu_seconds": 8.083488,
+        "system_cpu_seconds": 0.134624,
+        "max_rss": 227772,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 8.258995,
+      "finished_utc": "2026-12-08T11:39:41.631440+00:00",
+      "log_sha256": "e08923304bb3546e9513a238e38c76fb0297c29bd0375b9a44a6cf7a6b59e6cb",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/direct_check.py"
+      ]
+    },
+    {
+      "name": "worked_example",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:41.631978+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "worked_example.log",
+      "resource_usage": {
+        "user_cpu_seconds": 0.16278099999999998,
+        "system_cpu_seconds": 0.051941,
+        "max_rss": 25544,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 0.215242,
+      "finished_utc": "2026-12-08T11:39:41.848213+00:00",
+      "log_sha256": "4f317804bb230986f1ac8b50f50a60f57407cb4f853416e75ba3c7dcc112d560",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/worked_example.py"
+      ]
+    },
+    {
+      "name": "direct_nine",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:41.848879+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "direct_nine.log",
+      "resource_usage": {
+        "user_cpu_seconds": 2.665883,
+        "system_cpu_seconds": 0.042246,
+        "max_rss": 43708,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 2.722557,
+      "finished_utc": "2026-12-08T11:39:44.571835+00:00",
+      "log_sha256": "a7f1b6ec3dbe43fd1d450ed54c3e539e7d06bea0d434c1dd8fd24091c9c9e565",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/direct_nine.py"
+      ]
+    },
+    {
+      "name": "higher_moments",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:44.572368+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "higher_moments.log",
+      "resource_usage": {
+        "user_cpu_seconds": 0.193322,
+        "system_cpu_seconds": 0.008028,
+        "max_rss": 22716,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 0.201861,
+      "finished_utc": "2026-12-08T11:39:44.774636+00:00",
+      "log_sha256": "6b5c6345aae84d1fbe3790e6397a16968d212b1d49ac09a98d118db29f33ce67",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/higher_moments.py"
+      ]
+    },
+    {
+      "name": "nine_collisions",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:39:44.775176+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "nine_collisions.log",
+      "resource_usage": {
+        "user_cpu_seconds": 52.668037,
+        "system_cpu_seconds": 0.28546499999999997,
+        "max_rss": 81232,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 52.984606,
+      "finished_utc": "2026-12-08T11:40:37.760141+00:00",
+      "log_sha256": "9326b31f86aab290ed08c6d413d7bd779387cb23dd8591e4ad094ab9d549471f",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/nine_collisions.py"
+      ]
+    },
+    {
+      "name": "four_legs",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:40:37.760620+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "four_legs.log",
+      "resource_usage": {
+        "user_cpu_seconds": 20.130999,
+        "system_cpu_seconds": 0.47369,
+        "max_rss": 75212,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 20.628977,
+      "finished_utc": "2026-12-08T11:40:58.390116+00:00",
+      "log_sha256": "92c358cd444386b9ea34d95e618f902c4bff45787b38d6a1fc66082ddb8f6fb5",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/four_legs.py"
+      ]
+    },
+    {
+      "name": "nine_characters",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:40:58.390840+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "nine_characters.log",
+      "resource_usage": {
+        "user_cpu_seconds": 151.822582,
+        "system_cpu_seconds": 0.8071349999999999,
+        "max_rss": 340976,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 152.693285,
+      "finished_utc": "2026-12-08T11:43:31.084605+00:00",
+      "log_sha256": "db331a09eb9189130abe8e07bbc8c5fee92cbf4b0e78236662ce980d7e28a9fd",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/nine_characters.py"
+      ]
+    },
+    {
+      "name": "audit_additional",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:43:31.085429+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "audit_additional.log",
+      "resource_usage": {
+        "user_cpu_seconds": 5.904831,
+        "system_cpu_seconds": 0.19201,
+        "max_rss": 201184,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 6.100714,
+      "finished_utc": "2026-12-08T11:43:37.186568+00:00",
+      "log_sha256": "da6c2fa52f5f9f94781482ffcf18352dcbc00332cd44a5fea67417c7d0dccd58",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/audit_additional.py"
+      ]
+    },
+    {
+      "name": "audit_revision",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:43:37.187261+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "audit_revision.log",
+      "resource_usage": {
+        "user_cpu_seconds": 17.551504,
+        "system_cpu_seconds": 0.011835,
+        "max_rss": 33672,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 17.621166,
+      "finished_utc": "2026-12-08T11:43:54.808882+00:00",
+      "log_sha256": "334252190bc76a43903bb9933c69338d51d622d7c0a680b991778b993c88ff3f",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/audit_revision.py"
+      ]
+    },
+    {
+      "name": "six_point_example",
+      "status": "completed",
+      "started_utc": "2026-12-08T11:43:54.809496+00:00",
+      "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+      "log": "six_point_example.log",
+      "resource_usage": {
+        "user_cpu_seconds": 26.715345,
+        "system_cpu_seconds": 0.575952,
+        "max_rss": 315356,
+        "max_rss_unit": "KiB"
+      },
+      "exit_code": 0,
+      "seconds": 27.31152,
+      "finished_utc": "2026-12-08T11:44:22.121499+00:00",
+      "log_sha256": "59bf3babcd5ca588779378f285ae95edbc41888f1cb45cca8cd207ac3427ff00",
+      "portable_command": [
+        "python",
+        "-u",
+        "supplement/six_point_example.py"
+      ]
+    }
+  ]
+}

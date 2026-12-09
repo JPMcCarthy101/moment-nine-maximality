@@ -1,0 +1,134 @@
+{
+  "scope": "Changes between the exact executed candidate snapshot and the final candidate; excludes this self-describing record and MANIFEST.json. No computational core input changed.",
+  "changes": {
+    ".gitignore": {
+      "input_sha256": "d5890eefbd279071246960fe82b24b2607fc08c5ae86db2d243ffcee9c063076",
+      "final_sha256": "11a726e5f5f8e45caa30626fa2e7cbe8beb9e5abaf5a63ea2fef24cb0932d13d"
+    },
+    "README.md": {
+      "input_sha256": "7cb4367a82f4183cd5cba093774d23d8b8230280906ab2f20e6ab980cdcc920d",
+      "final_sha256": "186a313449eec00040bad0dd50ad764ea331cdf36ae6355e600139b73dbc3dc2"
+    },
+    "RELEASE_NOTES.md": {
+      "input_sha256": null,
+      "final_sha256": "1c86f4ee5504e97a9dbb1f96e2fd85d15a0436de357c6fa9d1c6b0d37109dc3d"
+    },
+    "THIRD_PARTY.md": {
+      "input_sha256": "2ece872cf43f8d8fe5a49b5a7882ed300d4186ebc4f16db13fce8434772a8547",
+      "final_sha256": "2baef19d69c11a10b48725a8df7237de1d7348c90806ae61e778e50c983e3143"
+    },
+    "docs/coverage.md": {
+      "input_sha256": "2693daff11ada61e43f9a67dc22db8e2c1ba0b9451e44362ee29d3abaaa933cd",
+      "final_sha256": "37d9e1a1a442e399ff6012a13da36bb82808fcfc51c542a9975089d06d53cb18"
+    },
+    "docs/mathematical_code_correspondence.md": {
+      "input_sha256": "8e6cffade4ef86b229418f0255bf3c1b621eb691104eb21ae84d630c4b7ced10",
+      "final_sha256": "340b233baadcc82c994184d7c4892f0d6a2e8d767049d9bbf2b4aaf503362cbd"
+    },
+    "docs/releasing.md": {
+      "input_sha256": null,
+      "final_sha256": "8505b67065470934701e97e24eb76c5a11bce21a539c55b72849be17f707dcf7"
+    },
+    "docs/reproducibility.md": {
+      "input_sha256": "6f2a2fd441d937f89074ff85b857d007547666890b0eadea1135b836e2641103",
+      "final_sha256": "cd61fa3e3a536cce6edfc04a96a43d45a79c5be927bf98f7bcc1e6b2c0caa8a9"
+    },
+    "records/repository-preparation/citation_validation.json": {
+      "input_sha256": null,
+      "final_sha256": "9cd7842f6c7c0143ab1af62b46551c7906da34ef41269c73beb94e09a603fcaf"
+    },
+    "records/repository-preparation/environment.json": {
+      "input_sha256": null,
+      "final_sha256": "2aca2a3ed47aba33cb0167bacf25015cc9a4dddf3c1babf00731fa86f26f8559"
+    },
+    "records/repository-preparation/finalization_checks.json": {
+      "input_sha256": null,
+      "final_sha256": "99623cd32cf21841b36db500ae724d4143a4c76ebd4a9a24cdab46a60f6c093e"
+    },
+    "records/repository-preparation/input_manifest.json": {
+      "input_sha256": null,
+      "final_sha256": "3d4f56df209df12e1b227ecaafb9c26d1726a968aeeccde5f7c4ad7c6c18a7b3"
+    },
+    "records/repository-preparation/input_snapshot.zip": {
+      "input_sha256": null,
+      "final_sha256": "4da11572f65b1d67a18883411c5aaf22895de2058a4f30ac50f1cc1687575ba9"
+    },
+    "records/repository-preparation/installation.log": {
+      "input_sha256": null,
+      "final_sha256": "f3f6f77cdc7d0ed9d981c953ccbd90bb1a4d33d0df5184e9352b0a1562705e8c"
+    },
+    "records/repository-preparation/reproduction_record.json": {
+      "input_sha256": null,
+      "final_sha256": "287d5a0180b630c57d32ea79eed85791c7134cf21076b93bab8c269ac71bba0e"
+    },
+    "records/repository-preparation/verification/audit_additional.log": {
+      "input_sha256": null,
+      "final_sha256": "da6c2fa52f5f9f94781482ffcf18352dcbc00332cd44a5fea67417c7d0dccd58"
+    },
+    "records/repository-preparation/verification/audit_revision.log": {
+      "input_sha256": null,
+      "final_sha256": "334252190bc76a43903bb9933c69338d51d622d7c0a680b991778b993c88ff3f"
+    },
+    "records/repository-preparation/verification/coverage.log": {
+      "input_sha256": null,
+      "final_sha256": "ac6958e4d2320af2c32b244f8c2200a8b1c85b1ff38d227d328e9aa0af7906fc"
+    },
+    "records/repository-preparation/verification/direct_check.log": {
+      "input_sha256": null,
+      "final_sha256": "e08923304bb3546e9513a238e38c76fb0297c29bd0375b9a44a6cf7a6b59e6cb"
+    },
+    "records/repository-preparation/verification/direct_nine.log": {
+      "input_sha256": null,
+      "final_sha256": "a7f1b6ec3dbe43fd1d450ed54c3e539e7d06bea0d434c1dd8fd24091c9c9e565"
+    },
+    "records/repository-preparation/verification/execution.json": {
+      "input_sha256": null,
+      "final_sha256": "f70b114ce538ab6de88d4515fa900a4c21c6ead587d50b8528530e04323eebd9"
+    },
+    "records/repository-preparation/verification/four_legs.log": {
+      "input_sha256": null,
+      "final_sha256": "92c358cd444386b9ea34d95e618f902c4bff45787b38d6a1fc66082ddb8f6fb5"
+    },
+    "records/repository-preparation/verification/higher_moments.log": {
+      "input_sha256": null,
+      "final_sha256": "6b5c6345aae84d1fbe3790e6397a16968d212b1d49ac09a98d118db29f33ce67"
+    },
+    "records/repository-preparation/verification/nine_characters.log": {
+      "input_sha256": null,
+      "final_sha256": "db331a09eb9189130abe8e07bbc8c5fee92cbf4b0e78236662ce980d7e28a9fd"
+    },
+    "records/repository-preparation/verification/nine_collisions.log": {
+      "input_sha256": null,
+      "final_sha256": "9326b31f86aab290ed08c6d413d7bd779387cb23dd8591e4ad094ab9d549471f"
+    },
+    "records/repository-preparation/verification/six_point_example.log": {
+      "input_sha256": null,
+      "final_sha256": "59bf3babcd5ca588779378f285ae95edbc41888f1cb45cca8cd207ac3427ff00"
+    },
+    "records/repository-preparation/verification/source_data_manifest.json": {
+      "input_sha256": null,
+      "final_sha256": "94a249d83098dc18bd5243e57ae18088d811597c01a92b61b8a1b029027ab0cb"
+    },
+    "records/repository-preparation/verification/verify.log": {
+      "input_sha256": null,
+      "final_sha256": "68febff2da480709f8eab4ff7253990bd23ab63548e631791ef06907899d3975"
+    },
+    "records/repository-preparation/verification/worked_example.log": {
+      "input_sha256": null,
+      "final_sha256": "4f317804bb230986f1ac8b50f50a60f57407cb4f853416e75ba3c7dcc112d560"
+    },
+    "records/repository-preparation/workflow_validation.json": {
+      "input_sha256": null,
+      "final_sha256": "cb62f514fb736e7ee53729ac6d85432af4f05eff7d1ce09e47b88b0e18ffdbdc"
+    },
+    "tools/editorial_checks.py": {
+      "input_sha256": "13a1d32dcf2415a5eb7cc9d31bb92b929a640208594a06c4f3c83902d81e9de1",
+      "final_sha256": "3cbe559500532efd86a5db13d26ee4a87503103acbcdda6ce054881cf4953cdb"
+    },
+    "tools/verify_integrity.py": {
+      "input_sha256": "5ed924f1ad2ce8f132d04c67fd0ccdc15674158583bd3bf1063ce70e30640e26",
+      "final_sha256": "d990013605c5e85dc2083ea778ed67f9c14a0f223a4ac234989cfbdfa610a349"
+    }
+  },
+  "removed_files": []
+}

@@ -1,0 +1,31 @@
+{
+  "manifest_rule": "SHA256 of UTF-8 compact sorted-key JSON of files mapping",
+  "identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+  "files": {
+    "supplement/audit_additional.py": "855cf5dfacce7e063b239b088262ab7b8d45e23b39260858f107b36ea7c07a38",
+    "supplement/audit_revision.py": "2b4be3a16d2ccfa9844ff9910e0be4f981ee018007c8c2d3b52a86501a4cdb52",
+    "supplement/certificates.json": "bc6b2a3c2cefc07e9419e93eec5cb3ded95b90f756497eff08519f0ee376837a",
+    "supplement/check_all.py": "41bb61f04364517e7fe4d208db83d6600742035dc21602f02f75d3fc1576433d",
+    "supplement/coverage.py": "bbd72c4ae51bc48e2e816e4b3d749e2d5b8aff59a523814d55d72dee83912651",
+    "supplement/direct_check.py": "53f942207b34cfeb189bdead0f2bef41107891f91c438ec77075d460e7c43ca2",
+    "supplement/direct_nine.py": "3dced0e48c4c0940f890f51f66e1fcc3c3445d613e71dab192a90ccf8abf6f6b",
+    "supplement/endpoint_forms.py": "01fb7f5e8cba32813b81bd0101f7b34a0ccd2ca0cc80ec2a1a662537ce3af258",
+    "supplement/four_leg_weights.json": "cc055a74cbadfc0dbcf7df2d55f04a68b0e750cf4843fb4395a5e246b9b445fe",
+    "supplement/four_legs.py": "d8b2e60a52d7e381dc02e919a6e2458a7b8d3f6def45f8478262c39bd7e8e512",
+    "supplement/higher_moments.py": "0fefc1e40f050f850212b837d57230e5f9cdd8f8001fe44b3bc3c7c78d725914",
+    "supplement/nine_character_weights.json": "3c1050d8855e1bbeee220bb5193c6f41c553871c4a354c3581e8309b5a600ca5",
+    "supplement/nine_characters.py": "3de2e6ca01a6863ca2bcbb3303a8443a8828b578b4db77fc378811484c039c84",
+    "supplement/nine_collisions.py": "b2932dc2f5f4c7960eb585f7ff06e4d112b2edc7fb180a16d886b3594615321e",
+    "supplement/nine_endpoint_weights.json": "a5c19681646e731e61f31532da274da57204625cc8e69cb5e0e78eee6c97f726",
+    "supplement/partition_forms.py": "a5a7c4a55942f7c7a1aca06e4285db7f2344214fa427e6284b0b092f4382c6e7",
+    "supplement/remaining_six.json": "76f4a8deb162b03a6ecf80579c3909ecaf75a956fbfd8f359ba6c0ecf3b43c5e",
+    "supplement/reproduce.py": "12d9eed9331aec4f9b481dc9c8841547c958f1517ad2244e6d642b6e47b4497b",
+    "supplement/requirements.txt": "a83a2a4ed7ab2e022b9b8a83cfa2b8cf52cc243006c597e8b96f90a8365590ac",
+    "supplement/sector_tests.py": "d57efb7bc3c6ab65a669110305820f4a806295906c8e3a76600eaa1e04d0b837",
+    "supplement/six_point_example.json": "25a5b9c6ac933ffcf3873dde4e8aa9ac39a4937c2a2fe6738f19cc6a9eae3a55",
+    "supplement/six_point_example.py": "97f5af6f35e6e849c4338a41b6bc3f80caae7fe198924cd5e1a60b800d738463",
+    "supplement/verify.py": "15c5c3c57375b728ea6e1bbdb8157b9c3b11749ee2e839a5568185c88895fa13",
+    "supplement/worked_example.py": "a25e52b669e3540d23643be14c2eb7fe2cdad22f358cc235fe87cd41c6cf9732",
+    "VERSION": "61f93937cb1951c85bced0f1e5024e217e3aee5bd8ca0c53f64b5f440e5c25ea"
+  }
+}

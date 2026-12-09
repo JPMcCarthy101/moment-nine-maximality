@@ -1,0 +1,10 @@
+{
+  "revision": "moment-nine-2026.12.09-r5",
+  "scope": "Notation interfaces, scaling and inherited identities only; not a new complete proof-verifier run.",
+  "started_utc": "2026-12-09T06:44:59.044201+00:00",
+  "finished_utc": "2026-12-09T06:44:59.189865+00:00",
+  "command": "python records/editorial_checks.py (from computational package root)",
+  "exit_code": 0,
+  "script_sha256": "053d6550ca5f70277920ce8850053a51008f07701a95fadbc18d2863d1327804",
+  "log_sha256": "c595c5201de1350d8cd95b85a46094737b2f64aa003866cf10aa15a513c5b9ec"
+}

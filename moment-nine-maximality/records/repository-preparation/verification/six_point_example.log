@@ -1,0 +1,12 @@
+Six-point character one: 61 local rows, 17 endpoint rows, four physical tests.
+local_denominators [500479, 1000958]
+common_denominator 360344880
+first_intrinsic_endpoint_test [['01021345', 1], ['01023145', -1], ['01201345', -1], ['01203145', 1]]
+literal_entry {'output': '010101202', 'left_pattern': '010102012', 'right_pattern': '010121021', 'internal_word': [2, 0, 1, 2], 'moment_indices': [2, 14], 'multiplicity': 1, 'scaled_input_product': 36, 'test_weights_at_zero_rotation': [[2, 4454415726, -1075534635], [4, -2806695902, -3269421097]], 'real_frequency_two_contribution': 160358966136}
+penalty_coefficient 24003296709405007840471160470255558113913782118234000000
+M 81254831882195807180027836852356405438285785622964317662542193
+output_error 180247519579015012799512320
+delta_basis 210949604161350422401915663346433898553084437874913249242252419817424012704447505371846922076160
+delta_output 2317172772758691543009660775192991553093335793894420592043141818255284192701544199618560
+All 33 lower Schur pivots for L - D^3 d s I are positive.
+PASS. The exact combined real form has the certified lower bound H > I on its ambient real basis.

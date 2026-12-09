@@ -1,0 +1,6 @@
+All 25 r4 source/data files match the retained identity.
+All 12 original execution-log hashes match; original run date retained.
+Rotation, conjugate reflection and D=T_{r^-1}M_{k,1} identities checked at k=2,...,10.
+Moment-coordinate rotation convention checked on an explicit five-leg partition tensor.
+Worked-example scaling table matches the exact r4 record.
+PASS. Editorial interface checks completed; no new full execution claimed.

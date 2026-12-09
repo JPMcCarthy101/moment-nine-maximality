@@ -1,0 +1,5 @@
+k=9, indices=307, orbit lengths={1: 1, 3: 3, 9: 33}
+  blocks={3: 76, 4: 231}, dimensions=[37, 33, 33, 36, 33, 33, 36, 33, 33]
+  single index 012012012 coefficients in N-k [21560, 33776, 19806, 5702, 864, 66, 2]
+  orbit / character-order pairs [(1, 37), (3, 36), (9, 33)] total 106
+  largest sign-test starting x 16 unresolved []

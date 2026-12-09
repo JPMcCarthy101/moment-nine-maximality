@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-09T07:24:12.008252+00:00",
+  "citation_sha256": "1ccb79a3fc5bcf311d282fdb2edd0c470104081149a646b02d25f49f1048c490",
+  "schema_url": "https://raw.githubusercontent.com/citation-file-format/citation-file-format/1.2.0/schema.json",
+  "schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+  "validator": "jsonschema Draft7Validator with FormatChecker",
+  "jsonschema_version": "4.26.0",
+  "yaml_version": "6.0.3",
+  "success": true,
+  "errors": []
+}

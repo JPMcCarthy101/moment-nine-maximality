@@ -1,0 +1,4 @@
+# Computational dependencies retain the recorded r4 version.
+-r requirements.lock.txt
+# YAML parsing is CI tooling, not part of the mathematical computation.
+PyYAML==6.0.3

@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-12-09T06:41:42.456432+00:00",
+  "kind": "Documentation and retained-file consistency check; no new execution of proof stages",
+  "manuscript_revision": "moment-nine-2026.12.09-r5",
+  "computational_version": "moment-nine-2026.12.08-r4",
+  "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734",
+  "source_data_files_matched": 25,
+  "original_execution_logs_matched": 12,
+  "degree_eight_finite_assignment_tables": "All entries for characters 0,2,4 match the unchanged data exactly",
+  "restored_entry": {
+    "character": 0,
+    "record": 10,
+    "x": [
+      48,
+      49
+    ],
+    "N": [
+      56,
+      57
+    ]
+  },
+  "proof_programs_changed": false,
+  "proof_data_changed": false
+}

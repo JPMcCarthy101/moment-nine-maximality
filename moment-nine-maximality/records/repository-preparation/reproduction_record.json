@@ -1,0 +1,22 @@
+{
+  "record_kind": "Fresh repository-preparation execution, separate from historical r4 and editorial r5 checks.",
+  "command": [
+    "/tmp/moment-nine-environment/bin/python",
+    "-u",
+    "supplement/reproduce.py",
+    "--output-dir",
+    "verification/new_run"
+  ],
+  "working_directory": "/tmp/moment-nine-reproduction/moment-nine-maximality",
+  "input_snapshot_sha256": "4da11572f65b1d67a18883411c5aaf22895de2058a4f30ac50f1cc1687575ba9",
+  "input_manifest_sha256": "3d4f56df209df12e1b227ecaafb9c26d1726a968aeeccde5f7c4ad7c6c18a7b3",
+  "environment_note": "A newly created Python 3.12.16 virtual environment; NumPy 2.3.5 installed before the clean-root requirements-ci command, which additionally installed PyYAML 6.0.3. The full mathematical driver used only the supplied files, Python and NumPy.",
+  "core_file_changes_after_run": false,
+  "github_actions_execution": "not_run",
+  "start_utc": "2026-12-09T07:17:54.474514+00:00",
+  "finish_utc": "2026-12-09T07:22:45.973695+00:00",
+  "summed_stage_seconds": 291.486431,
+  "max_child_rss_kib": 343980,
+  "stages_passed": 12,
+  "source_data_identity_sha256": "4fbd4ab448247070b429896a28f9ca67097d31f9dbd34fd2f6bd040f208be734"
+}

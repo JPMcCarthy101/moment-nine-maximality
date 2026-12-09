@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-12-09T07:24:57.092169+00:00",
+  "checks": {
+    "unexpected_core_file_before_manifest_regeneration": "rejected",
+    "disabled_assertions_in_editorial_checker": "rejected",
+    "archived_fresh_execution_log_corruption": "detected by repository manifest"
+  },
+  "scope": "Additional checks of repository integrity-helper guards; not another complete mathematical execution.",
+  "helper_changes_since_full_run": "Added exact core-file-set check, disabled-assertion rejection in the adapted editorial tool, and inclusion of archived verification logs in the repository manifest. No computational core file changed."
+}

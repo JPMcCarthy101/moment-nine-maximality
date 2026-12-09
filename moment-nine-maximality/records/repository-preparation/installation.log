@@ -1,0 +1,10 @@
+Requirement already satisfied: numpy==2.3.5 in /tmp/moment-nine-environment/lib/python3.12/site-packages (from -r /tmp/moment-nine-reproduction/moment-nine-maximality/requirements.lock.txt (line 2)) (2.3.5)
+Collecting PyYAML==6.0.3 (from -r requirements-ci.txt (line 4))
+  Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (807 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 807.9/807.9 kB 10.1 MB/s  0:00:00
+Installing collected packages: PyYAML
+Successfully installed PyYAML-6.0.3
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /tmp/moment-nine-environment/bin/python -m pip install --upgrade pip
