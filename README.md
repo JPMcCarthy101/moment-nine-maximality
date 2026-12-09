@@ -6,16 +6,17 @@ This is a **wholly AI-produced mathematical investigation under the prompting an
 
 ## Mathematical scope
 
-The accompanying paper claims that, for every integer $N\geq6$ and every compact quantum group $S_N\lneq\mathbb G\leq S_N^+$ with Tannaka–Krein dual $\mathcal C$, for nonnegative integers $a,b$,
+The accompanying paper claims that, for every integer N ≥ 6 and every compact quantum group satisfying `S_N ⊊ G ≤ S_N^+` with Tannaka–Krein dual C, the following equality holds for all nonnegative integers a and b with a + b ≤ 9:
 
-$$
-\operatorname{hom}_{\mathcal C}(a,b)=\operatorname{hom}_{\mathcal{NC}}(a,b)
-\qquad(a,b\geq0,\ a+b\leq9).
-$$
+```text
+hom_C(a,b) = hom_NC(a,b)
+```
 
-The fixed-vector spaces and Haar monomial moments consequently agree through degree nine; the character moments are the Catalan numbers. The proof starts from the established moment-six theorem and treats the seventh, eighth and ninth steps in order, including every exceptional parameter $N\geq6$. Independent degree-ten results are outside this repository's active verification scope.
+Here NC denotes the non-crossing partition dual.
 
-The principal methodological predecessor is the work of **Claude and Teo** (the published byline), contributed by **Teo Banica**. Their contraction and character methods give degree-seven agreement uniformly, the degree-eight half-turn result for $7\leq N\leq37$, computational degree-eight agreement for $8\leq N\leq37$, and numerical degree-nine results at $N\in\{9,10,11,12,13,17,19,23\}$. **Sébastien Palcoux** obtains the overlapping degree-eight result at $N=7$ under the stated complex fusion-category and fibre-compatible tensor-functor hypotheses; that result is not imported as a theorem for arbitrary infinite compact intermediates. The extension here concerns uniform parameter coverage and exact verification of its finite calculations. Pinned references are listed in [the citation guide](docs/citation.md).
+The fixed-vector spaces and Haar monomial moments consequently agree through degree nine; the character moments are the Catalan numbers. The proof starts from the established moment-six theorem and treats the seventh, eighth and ninth steps in order, including every exceptional parameter N ≥ 6. Independent degree-ten results are outside this repository's active verification scope.
+
+The principal methodological predecessor is the work of **Claude and Teo** (the published byline), contributed by **Teo Banica**. Their contraction and character methods give degree-seven agreement uniformly, the degree-eight half-turn result for 7 ≤ N ≤ 37, computational degree-eight agreement for 8 ≤ N ≤ 37, and numerical degree-nine results at N ∈ {9, 10, 11, 12, 13, 17, 19, 23}. **Sébastien Palcoux** obtains the overlapping degree-eight result at N = 7 under the stated complex fusion-category and fibre-compatible tensor-functor hypotheses; that result is not imported as a theorem for arbitrary infinite compact intermediates. The extension here concerns uniform parameter coverage and exact verification of its finite calculations. Pinned references are listed in [the citation guide](docs/citation.md).
 
 ## Run the computation
 
